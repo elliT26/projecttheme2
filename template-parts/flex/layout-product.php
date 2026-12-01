@@ -1,13 +1,18 @@
 <?php
 /**
  * Product (Product Grid)
- * Felder: products (repeater: image, title, description, link)
+ * Felder: heading, products (repeater: image, title, description, link)
  */
 
+$heading = get_sub_field('heading');
 $products = get_sub_field('products') ?: [];
 ?>
 
 <?php if (!empty($products)): ?>
+  <?php if ($heading): ?>
+    <h2 class="product-section__heading"><?php echo esc_html($heading); ?></h2>
+  <?php endif; ?>
+
 <div class="product-grid">
   <?php foreach ($products as $product): ?>
     <?php

@@ -2682,6 +2682,26 @@
                     "display": "block",
                     "sub_fields": [
                         {
+                            "key": "field_product_heading",
+                            "label": "Überschrift",
+                            "name": "heading",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
                             "key": "field_product_items",
                             "label": "Produkte",
                             "name": "products",
@@ -3894,5 +3914,5 @@
     "acfe_form": 0,
     "acfe_meta": "",
     "acfe_note": "",
-    "modified": 1796119493
+    "modified": 1796121498
 }
