@@ -60,6 +60,9 @@ while (have_rows('page_modules')) : the_row();
     case 'bildboxen':
       get_template_part('template-parts/flex/layout', 'bildboxen'); break;
 
+    case 'product':
+      get_template_part('template-parts/flex/layout', 'product'); break;
+
     case 'galerie':
       get_template_part('template-parts/flex/layout', 'galerie'); break;
 

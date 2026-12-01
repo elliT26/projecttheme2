@@ -9,7 +9,7 @@
   --theme-transition: all 0.3s ease-in-out;
 
 
-  --family-primary: 'Playwrite Display', sans-serif;
+  
 
   /* Color Primitives */
 :root {
@@ -453,8 +453,8 @@
   /* string */
   --family-mono: Roboto Mono;
   --family-sans: Roboto Mono;
-  --family-serif: Playwrite US Trad;
-  --string: String value;
+  --family-primary: 'Playwrite Display', sans-serif;
+  /*--string: String value;*/
   --weight-black-italic: Black Italic;
   --weight-bold-italic: Bold Italic;
   --weight-extra-bold-italic: Extra Bold Italic;
