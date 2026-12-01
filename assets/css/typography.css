@@ -1,6 +1,15 @@
 /*
  * Typography
  */
+
+@font-face {
+  font-family: 'Playwrite Display';
+  src: url(assets/css/fonts/PlaywriteUSTrad-VariableFont_wght.ttf) format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+
 html,
 body {
   -webkit-font-smoothing: antialiased;
