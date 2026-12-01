@@ -9,12 +9,14 @@ function section_open(array $opts = []) {
     $bg        = $opts['bg'] ?? 'none';
     $container = $opts['container'] ?? 'container-lg';
     $py        = $opts['padding_y'] ?? 'py-5';
-    $show      = $opts['show_on'] ?? 'everywhere'; // everywhere | only-mobile | only-desktop
+    $show      = $opts['show_on'] ?? 'everywhere';
 
-    // Sichtbarkeits-Klassen mappen (Bootstrap)
-    $visClass = '';
-    if ($show === 'only-mobile')  $visClass = 'd-lg-none';
-    if ($show === 'only-desktop') $visClass = 'd-none d-lg-block';
+    // Bestehende ACF-Layouts speichern unterschiedliche Werte für dieselbe Auswahl.
+    $visClass = match ($show) {
+        'Nur Mobil', 'mobile', 'only-mobile' => 'd-lg-none',
+        'Nur Desktop', 'desktop', 'only-desktop' => 'd-none d-lg-block',
+        default => '',
+    };
 
     $classesSection = trim("section section--bg-{$bg} {$py} {$visClass}");
     echo '<section'.($id ? ' id="'.esc_attr($id).'"' : '').' class="'.$name.' '.esc_attr($classesSection).'">';
